@@ -17,7 +17,7 @@ It's **very important** you use the **`gregtechmod`** loader for removing recipe
 ```
 
 <details>
-  <summary><h4>Invididual machine Zen methods</h4></summary>
+  <summary><h4>Detailed recipe Zen Class usage</h4></summary>
 
 ### Alloy Smelter
 `mods.gregtechmod.AlloySmelter`
@@ -301,7 +301,7 @@ void removeFuel(IItemStack stack)
 ```
 
 <details>
-  <summary><h4>Invididual fuel Zen class identifiers and usages</h4></summary>
+  <summary><h4>Detailed fuel Zen Class usage</h4></summary>
 
 ### Dense Liquid
 `mods.gregtechmod.fuel.DenseLiquid`
@@ -342,7 +342,7 @@ Used in the Large Steam Turbine, as well as the Steam Engine upgrade.
 Utility methods for modifying the `OreDictHandler`, which is used to generate dynamic recipes.
 
 <details>
-  <summary><h4>Invididual oredict Zen methods</h4></summary>
+  <summary><h4>Detailed oredict Zen methods usage</h4></summary>
 
 ### Ore Aliases
 
