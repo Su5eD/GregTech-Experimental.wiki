@@ -20,9 +20,6 @@ It's **very important** you use the **`gregtechmod`** loader for removing recipe
   <summary><h4>Invididual machine Zen methods</h4></summary>
 
 ### Alloy Smelter
-
-#### Zen Class
-
 `mods.gregtechmod.AlloySmelter`
 
 #### Methods
@@ -35,9 +32,6 @@ void removeRecipe(IItemStack[] inputs)
 ```
 
 ### Assembler
-
-#### Zen Class
-
 `mods.gregtechmod.Assembler`
 
 #### Methods
@@ -50,9 +44,6 @@ void removeRecipe(IItemStack[] inputs)
 ```
 
 ### Bending Machine
-
-#### Zen Class
-
 `mods.gregtechmod.Bender`
 
 #### Methods
@@ -65,9 +56,6 @@ void removeRecipe(IItemStack input)
 ```
 
 ### Automatic Canning Machine
-
-#### Zen Class
-
 `mods.gregtechmod.Canner`
 
 #### Methods
@@ -80,9 +68,6 @@ void removeRecipe(IItemStack[] inputs)
 ```
 
 ### Chemical Reactor
-
-#### Zen Class
-
 `mods.gregtechmod.ChemicalReactor`
 
 #### Methods
@@ -95,9 +80,6 @@ void removeRecipe(IItemStack[] inputs)
 ```
 
 ### Distillation Tower
-
-#### Zen Class
-
 `mods.gregtechmod.DistillationTower`
 
 #### Methods
@@ -121,9 +103,6 @@ void removeRecipe(IItemStack input, int cells)
 ```
 
 ### Fusion Reactor
-
-#### Zen Class
-
 `mods.gregtechmod.FusionReactor`
 
 #### Methods
@@ -144,9 +123,6 @@ void removeRecipe(ILiquidStack[] inputs)
 ```
 
 ### Implosion Compressor
-
-#### Zen Class
-
 `mods.gregtechmod.ImplosionCompressor`
 
 #### Methods
@@ -161,9 +137,6 @@ void removeRecipe(IItemStack input, int tnt)
 ```
 
 ### Industrial Blast Furnace
-
-#### Zen Class
-
 `mods.gregtechmod.IndustrialBlastFurnace`
 
 #### Methods
@@ -181,9 +154,6 @@ void removeRecipe(IItemStack[] inputs)
 ```
 
 ### Industrial Centrifuge
-
-#### Zen Class
-
 `mods.gregtechmod.IndustrialCentrifuge`
 
 #### Methods
@@ -208,9 +178,6 @@ void removeRecipe(IItemStack input, int cells)
 
 
 ### Industrial Electrolyzer
-
-#### Zen Class
-
 `mods.gregtechmod.IndustrialElectrolyzer`
 
 #### Methods
@@ -234,9 +201,6 @@ void removeRecipe(IItemStack input, int cells)
 ```
 
 ### Industrial Grinder
-
-#### Zen Class
-
 `mods.gregtechmod.IndustrialGrinder`
 
 #### Methods
@@ -249,9 +213,6 @@ void removeRecipe(IItemStack input, ILiquidStack fluid)
 ```
 
 ### Industrial Sawmill
-
-#### Zen Class
-
 `mods.gregtechmod.IndustrialSawmill`
 
 #### Methods
@@ -266,9 +227,6 @@ void removeRecipe(IItemStack input, ILiquidStack fluid)
 ```
 
 ### Lathe
-
-#### Zen Class
-
 `mods.gregtechmod.Lathe`
 
 #### Methods
@@ -281,9 +239,6 @@ void removeRecipe(IItemStack input)
 ```
 
 ### Printer
-
-#### Zen Class
-
 `mods.gregtechmod.Printer`
 
 #### Methods
@@ -299,9 +254,6 @@ void removeRecipe(IItemStack[] inputs)
 ```
 
 ### Vacuum Freezer
-
-#### Zen Class
-
 `mods.gregtechmod.VacuumFreezer`
 
 #### Methods
@@ -314,9 +266,6 @@ void removeRecipe(IItemStack input)
 ```
 
 ### Wiremill
-
-#### Zen Class
-
 `mods.gregtechmod.Wiremill`
 
 #### Methods
