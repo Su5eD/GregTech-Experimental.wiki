@@ -1,5 +1,3 @@
-# CraftTweaker Support
-
 ## Recipes
 Each recipe support class contains methods for adding and removing recipes, including variants with optional parameters. A lot of parameter types are resused so I'll briefly explain the common ones to avoid duplicate docs:
 - `IIngredient input`: A single ingredient representing one input slot. It may come in an `IIngredient[]` array variant as well for multi input recipes.
